@@ -4,10 +4,10 @@ NovaShop is a production-style full-stack e-commerce application built for the T
 
 | | |
 |---|---|
-| **Live application** | https://novashop-ecommerce-xi.vercel.app/ |
+| **Live application** | https://novashop-ecommerce-dusky.vercel.app/ |
 | **GitHub repository** | https://github.com/Obraims/novashop-ecommerce |
 | **Demo account** | `demo@novashop.dev` / `demo1234` (has one order in order history) |
-| **Health check** | https://novashop-ecommerce-xi.vercel.app/health |
+| **Health check** | https://novashop-ecommerce-dusky.vercel.app/health |
 
 ![NovaShop home page](docs/screenshots/home.png)
 
@@ -179,28 +179,21 @@ novashop-ecommerce/
 │   ├── auth.test.js        # Auth unit tests
 │   └── store.test.js       # Storage and catalog unit tests
 ├── docs/
-│   ├── screenshots/        # README screenshots
-│   └── demo/               # Demo video (see below)
+│   └── screenshots/        # README screenshots
 ├── server.js               # Express app and API routes
 ├── vercel.json             # Routing and function settings
 ├── .github/workflows/ci.yml
 ├── ARCHITECTURE.md         # Technical architecture documentation
 ├── TEST_COVERAGE.md        # Test coverage report
 ├── FINAL_REPORT.md         # Final project report
-├── DEMO_SCRIPT.md          # Demo walkthrough script
 └── .env.example
 ```
-
-## Demo video
-
-The walkthrough video is in [`docs/demo/novashop-demo.mp4`](docs/demo/novashop-demo.mp4) (local build) and the narration script is in [DEMO_SCRIPT.md](DEMO_SCRIPT.md). For the internship submission, upload the video to Google Drive together with this report set and paste the share link in the form.
 
 ## Documentation
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — components, data model, request flows, security, deployment, design decisions.
 - [TEST_COVERAGE.md](TEST_COVERAGE.md) — coverage report and test inventory.
 - [FINAL_REPORT.md](FINAL_REPORT.md) — problem, solution, verification evidence, challenges and future work.
-- [DEMO_SCRIPT.md](DEMO_SCRIPT.md) — step-by-step demo walkthrough with narration.
 
 ## Image credits
 
