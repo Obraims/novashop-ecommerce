@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NovaShop — thoughtfully picked everyday tech and lifestyle essentials. Free shipping on orders over $75." />
+  <meta name="theme-color" content="#16151c" />
+  <title>NovaShop — Everyday tech, thoughtfully picked</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='38' font-weight='700' text-anchor='middle' fill='white'%3EN%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="announce">
+    <span>Free shipping on orders over $75</span>
+    <span class="announce-dot" aria-hidden="true">•</span>
+    <span>30-day easy returns</span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="NovaShop home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>NovaShop</span>
+      </a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#shop" data-category-link="electronics">Electronics</a>
+        <a href="#shop" data-category-link="accessories">Accessories</a>
+        <a href="#shop" data-category-link="lifestyle">Lifestyle</a>
+      </nav>
+      <div class="header-actions">
+        <button id="accountBtn" class="ghost-btn" type="button">Sign in</button>
+        <button id="signOutBtn" class="ghost-btn hidden" type="button">Sign out</button>
+        <button id="cartBtn" class="cart-btn" type="button" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Nova Collection · 2026</span>
+        <h1>Everyday tech,<br />thoughtfully picked.</h1>
+        <p class="hero-text">
+          Headphones that cancel the noise, lamps that love your eyes, bags that carry your life.
+          A small, carefully chosen collection of things you will actually use every day.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#shop">Shop the collection</a>
+          <a class="btn ghost" href="#shop" data-category-link="electronics">Explore electronics</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>Free</strong><span>shipping over $75</span></li>
+          <li><strong>30 days</strong><span>easy returns</span></li>
+          <li><strong>Live</strong><span>stock updates</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-blob"></div>
+        <div class="hero-card">
+          <img src="/images/headphones.jpg" alt="" onerror="this.onerror=null;this.src='/images/placeholder.svg'" />
+          <div class="hero-chip hero-chip-top">
+            <span class="chip-dot"></span>
+            <div><strong>Aurora ANC</strong><span>40-hour battery</span></div>
+          </div>
+          <div class="hero-chip hero-chip-bottom">
+            <div><strong>4.8 ★</strong><span>214 happy listeners</span></div>
+            <div class="hero-price">$149<span>.99</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="shop">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Shop</span>
+          <h2>Browse the collection</h2>
+        </div>
+        <div class="live-badge" id="liveBadge" title="Stock updates stream from the server in real time">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="liveText">Connecting…</span>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="searchInput">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" type="search" placeholder="Search headphones, lamps, bags…" autocomplete="off" aria-label="Search products" />
+        </label>
+        <label class="sort-box" for="sortSelect">
+          <span>Sort</span>
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="chips" id="categoryChips" role="group" aria-label="Filter by category"></div>
+      <p class="result-count" id="resultCount"></p>
+
+      <div id="productGrid" class="grid" aria-live="polite"></div>
+
+      <div id="emptyState" class="empty hidden">
+        <div class="empty-icon" aria-hidden="true">🔍</div>
+        <h3>Nothing matches that search</h3>
+        <p class="muted">Try a different keyword or clear the filters.</p>
+        <button id="resetFiltersBtn" class="btn primary" type="button">Clear filters</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">N</span><span>NovaShop</span></a>
+        <p class="muted">
+          A full-stack demo store: Express API, signed session tokens, Vercel Blob storage
+          and live stock updates over Server-Sent Events.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Obraims/novashop-ecommerce" target="_blank" rel="noopener">GitHub repository</a>
+        <a href="/health" target="_blank" rel="noopener">API health</a>
+        <a href="#shop">Shop</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 NovaShop · Built with Node.js, Express and vanilla JavaScript.</p>
+  </footer>
+
+  <!-- Shared overlay -->
+  <div id="overlay" class="overlay hidden"></div>
+
+  <!-- Cart drawer -->
+  <aside id="cartDrawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="drawer-head">
+      <div>
+        <span class="eyebrow">Your bag</span>
+        <h2 id="cartTitle">Shopping cart</h2>
+      </div>
+      <button class="icon-btn" data-close type="button" aria-label="Close cart">✕</button>
+    </div>
+    <div id="shipProgress" class="ship-progress hidden">
+      <p id="shipMessage"></p>
+      <div class="bar"><span id="shipBar"></span></div>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div id="cartEmpty" class="cart-empty hidden">
+      <div class="empty-icon" aria-hidden="true">🛒</div>
+      <h3>Your cart is empty</h3>
+      <p class="muted">Add something you love and it will show up here.</p>
+      <button class="btn primary" type="button" data-close>Continue shopping</button>
+    </div>
+    <div class="cart-foot" id="cartFoot">
+      <dl class="summary">
+        <div><dt>Subtotal</dt><dd id="cartSubtotal">$0.00</dd></div>
+        <div><dt>Shipping</dt><dd id="cartShipping">—</dd></div>
+        <div class="total"><dt>Total</dt><dd id="cartTotal">$0.00</dd></div>
+      </dl>
+      <button id="checkoutBtn" class="btn primary block" type="button">Checkout</button>
+      <p class="fine">Stock is checked again on the server when you place the order.</p>
+    </div>
+  </aside>
+
+  <!-- Auth modal -->
+  <div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="modal-card auth-card">
+      <button class="icon-btn modal-close" data-close type="button" aria-label="Close">✕</button>
+      <div class="auth-brand"><span class="brand-mark" aria-hidden="true">N</span><span>NovaShop</span></div>
+      <div class="auth-tabs" role="tablist" aria-label="Account">
+        <button class="auth-tab active" id="loginTab" data-auth-tab="login" type="button" role="tab" aria-selected="true">Sign in</button>
+        <button class="auth-tab" id="registerTab" data-auth-tab="register" type="button" role="tab" aria-selected="false">Create account</button>
+      </div>
+      <h2 id="authTitle">Welcome back</h2>
+      <p class="muted" id="authSubtitle">Sign in to check out and see your orders.</p>
+      <form id="authForm" novalidate>
+        <label class="field hidden" id="nameField">
+          <span>Full name</span>
+          <input id="nameInput" type="text" autocomplete="name" maxlength="60" placeholder="Ada Lovelace" />
+        </label>
+        <label class="field">
+          <span>Email</span>
+          <input id="emailInput" type="email" autocomplete="email" required placeholder="you@example.com" />
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <input id="passwordInput" type="password" autocomplete="current-password" required minlength="6" placeholder="At least 6 characters" />
+        </label>
+        <p id="authError" class="form-error" role="alert"></p>
+        <button id="authSubmit" class="btn primary block" type="submit">Sign in</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Product detail modal -->
+  <div id="productModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="pmName">
+    <div class="modal-card product-modal-card">
+      <button class="icon-btn modal-close" data-close type="button" aria-label="Close">✕</button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Orders modal -->
+  <div id="ordersModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="ordersTitle">
+    <div class="modal-card orders-card">
+      <button class="icon-btn modal-close" data-close type="button" aria-label="Close">✕</button>
+      <span class="eyebrow">Account</span>
+      <h2 id="ordersTitle">Your orders</h2>
+      <div id="ordersList" class="orders-list"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
