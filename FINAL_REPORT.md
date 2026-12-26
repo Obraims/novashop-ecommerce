@@ -5,7 +5,7 @@
 | Deliverable | Location |
 |---|---|
 | GitHub repository | https://github.com/Obraims/novashop-ecommerce |
-| Live deployment | https://novashop-ecommerce-xi.vercel.app/ |
+| Live deployment | https://novashop-ecommerce-dusky.vercel.app/ |
 | Technical architecture documentation | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | Test coverage report | [TEST_COVERAGE.md](TEST_COVERAGE.md) |
 | Final project report | this file |
@@ -43,7 +43,7 @@ NovaShop is a full-stack e-commerce storefront with its own API, database, authe
 | Test coverage report | Done | `TEST_COVERAGE.md` |
 | Final project report | Done | This document |
 | GitHub repository | Done | https://github.com/Obraims/novashop-ecommerce (all source, docs, tests, CI) |
-| Live application | Done | https://novashop-ecommerce-xi.vercel.app/ |
+| Live application | Done | https://novashop-ecommerce-dusky.vercel.app/ |
 
 ## 4. Key features
 
@@ -120,7 +120,7 @@ The first UI used emoji as product images. I generated four studio-style product
 `node --test tests/` failed on Windows in this Node version. Switching to the quoted glob `node --test "tests/*.test.js"` works cross-platform, including in GitHub Actions.
 
 **7. Local network could not reach the default Vercel anycast IP.**
-Direct requests to the production domain timed out from this machine even though DNS resolved. For verification I used `curl --resolve novashop-ecommerce-xi.vercel.app:443:76.76.21.21` (the working Vercel anycast address) and confirmed the same results through an external fetch. This is a local network routing issue, not an application issue; the public URL loads normally for other networks.
+Direct requests to the production domain timed out from this machine even though DNS resolved. For verification I used `curl --resolve novashop-ecommerce-dusky.vercel.app:443:76.76.21.21` (the working Vercel anycast address) and confirmed the same results through an external fetch. This is a local network routing issue, not an application issue; the public URL loads normally for other networks.
 
 ## 8. Lessons learned
 
@@ -141,6 +141,6 @@ Direct requests to the production domain timed out from this machine even though
 
 ## 10. Submission notes
 
-- In the submission form, use the repository `https://github.com/Obraims/novashop-ecommerce` and the live URL `https://novashop-ecommerce-xi.vercel.app/` (both belong to the e-commerce project, not the earlier incident-desk project).
-- Upload this report set (README, ARCHITECTURE, TEST_COVERAGE, FINAL_REPORT) and `docs/demo/novashop-demo.mp4` to Google Drive and paste the shared link into the form.
+- In the submission form, use the repository `https://github.com/Obraims/novashop-ecommerce` and the live URL `https://novashop-ecommerce-dusky.vercel.app/` (both belong to the e-commerce project, not the earlier incident-desk project).
+- Upload this report set (README, ARCHITECTURE, TEST_COVERAGE, FINAL_REPORT) and your demo video to Google Drive and paste the shared link into the form.
 - Demo login for reviewers: `demo@novashop.dev` / `demo1234` (the account already has one order, so order history is visible immediately).
