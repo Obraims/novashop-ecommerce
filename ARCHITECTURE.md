@@ -242,7 +242,7 @@ Shipping rule: `shipping = subtotal >= 75 ? 0 : 5.99`, `total = round(subtotal +
 
 ## 9. Deployment topology
 
-- **Vercel project:** `novashop-ecommerce` (`obraims-projects-d0bfc7b8`), production alias `https://novashop-ecommerce-xi.vercel.app/`.
+- **Vercel project:** `novashop-ecommerce` (`obraims-projects-d0bfc7b8`), production alias `https://novashop-ecommerce-dusky.vercel.app/`.
 - **Static files:** `public/` is served from the CDN (HTML, CSS, JS, product images, placeholder).
 - **Function:** `api/index.js` imports `server.js`; `vercel.json` rewrites `/api/(.*)` and `/health` to it and sets `maxDuration` to 30 seconds.
 - **Blob store:** `novashop-db` (private, region `iad1`). Vercel injects `BLOB_READ_WRITE_TOKEN` into Production, Preview and Development.

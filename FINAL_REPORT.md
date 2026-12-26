@@ -9,7 +9,7 @@
 | Technical architecture documentation | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | Test coverage report | [TEST_COVERAGE.md](TEST_COVERAGE.md) |
 | Final project report | this file |
-| Demo video | [docs/demo/novashop-demo.mp4](docs/demo/novashop-demo.mp4) (script: [DEMO_SCRIPT.md](DEMO_SCRIPT.md)) |
+| Demo video | Recorded separately |
 | Reports and demo folder (Google Drive) | Upload the repository documents and demo video to Drive, then paste the share link in the submission form |
 
 ## 1. Problem statement
@@ -38,7 +38,7 @@ NovaShop is a full-stack e-commerce storefront with its own API, database, authe
 | Real-time features | Done | SSE `/api/events` with `stock:updated` broadcast and live status badge in the UI |
 | Testing | Done | 19 tests across integration and unit files; coverage thresholds in `npm run coverage` |
 | Deployment | Done | Vercel production alias + private Blob store + GitHub Actions CI |
-| Demo video | Done | `docs/demo/novashop-demo.mp4` recorded from the local app; script in `DEMO_SCRIPT.md` |
+| Demo video | Done | Recorded separately |
 | Technical architecture documentation | Done | `ARCHITECTURE.md` with diagrams, flows, decisions and limits |
 | Test coverage report | Done | `TEST_COVERAGE.md` |
 | Final project report | Done | This document |
